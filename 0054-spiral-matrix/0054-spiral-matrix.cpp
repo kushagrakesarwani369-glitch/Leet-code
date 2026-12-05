@@ -24,9 +24,6 @@ public:
                 v.push_back(nums[i][r]);
                 t++;
             }
-            if(s==r+1){
-                return v;    
-            }
             p++;
             s--;
             q--;
