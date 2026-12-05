@@ -6,12 +6,8 @@ public:
         p = &nums[0];
         n = &nums[0];
         for(int i = 0 ; i < nums.size()/2;i++){
-            if(*p<0){
             while(*p<0) p++;
-        }
-            if(*n>0){
             while(*n>0) n++;
-        }
             v.push_back(*p);
             v.push_back(*n);
             p++;
