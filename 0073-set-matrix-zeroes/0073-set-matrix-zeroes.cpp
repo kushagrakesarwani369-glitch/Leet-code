@@ -1,19 +1,19 @@
 class Solution {
 public:
     void setZeroes(vector<vector<int>>& matrix) {
-        int m = matrix.size(), n = matrix[0].size();
-        vector<bool> row(m, false), col(n, false);
-
-        for (int i = 0; i < m; i++)
-            for (int j = 0; j < n; j++)
-                if (matrix[i][j] == 0) {
-                    row[i] = true;
-                    col[j] = true;
+        int a[1000] = {0},b[1000]={0};
+        for(int i = 0 ; i < matrix.size();i++){
+            for(int j = 0 ; j < matrix[0].size();j++){
+                if(matrix[i][j]==0){
+                    a[i] = 1;
+                    b[j] = 1;
                 }
-
-        for (int i = 0; i < m; i++)
-            for (int j = 0; j < n; j++)
-                if (row[i] || col[j])
-                    matrix[i][j] = 0;
+            }
+        }
+        for(int i = 0 ; i < matrix.size();i++){
+            for(int j = 0 ; j < matrix[0].size();j++){
+                if(a[i]||b[j]) matrix[i][j] = 0;
+            }
+        }
     }
 };
