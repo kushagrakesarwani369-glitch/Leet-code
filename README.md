@@ -49,6 +49,7 @@
 | [0075-sort-colors](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0075-sort-colors/) | Medium |
 | [0118-pascals-triangle](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0119-pascals-triangle-ii/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0189-rotate-array/) | Medium |
 | [0229-majority-element-ii](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0229-majority-element-ii/) | Medium |
@@ -64,6 +65,7 @@
 | [0053-maximum-subarray](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0053-maximum-subarray/) | Medium |
 | [0118-pascals-triangle](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0119-pascals-triangle-ii/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
