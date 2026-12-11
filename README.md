@@ -51,6 +51,7 @@
 | [0088-merge-sorted-array](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0119-pascals-triangle-ii/) | Easy |
+| [0128-longest-consecutive-sequence](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0189-rotate-array/) | Medium |
@@ -90,6 +91,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0001-two-sum/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0128-longest-consecutive-sequence](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0169-majority-element](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0169-majority-element/) | Easy |
 | [0205-isomorphic-strings](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0205-isomorphic-strings/) | Easy |
 | [0229-majority-element-ii](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0229-majority-element-ii/) | Medium |
@@ -163,4 +165,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0075-sort-colors/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0128-longest-consecutive-sequence/) | Medium |
 <!---LeetCode Topics End-->
