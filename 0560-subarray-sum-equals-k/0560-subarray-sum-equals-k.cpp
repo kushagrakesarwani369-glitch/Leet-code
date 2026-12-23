@@ -1,13 +1,14 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-        int sum  =0,cnt = 0;
-        for(int i = 0 ; i < nums.size()-1;i++){
-            nums[i+1] += nums[i];
-        }
+        int sum  = 0,cnt = 0;
+        map<int,int>m;
         for(int i = 0 ; i < nums.size();i++){
-            if(nums[i]==k)cnt++;
-            cnt += count(nums.begin(),nums.begin()+i,(nums[i]-k));
+            sum += nums[i];
+            if(sum==k)cnt++;
+            auto it = m.find(sum-k);
+            if(it != m.end())cnt += it->second;
+            m[sum]++;
         }
         return cnt;
     }
