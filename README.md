@@ -7,6 +7,7 @@
 | [0007-reverse-integer](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0048-rotate-image/) | Medium |
+| [0069-sqrtx](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0268-missing-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0509-fibonacci-number/) | Easy |
@@ -133,6 +134,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0069-sqrtx](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0268-missing-number/) | Easy |
 | [0704-binary-search](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0704-binary-search/) | Easy |
 ## Bit Manipulation
@@ -177,4 +179,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0560-subarray-sum-equals-k/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
