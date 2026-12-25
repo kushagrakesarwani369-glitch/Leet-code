@@ -6,7 +6,7 @@ public:
         for(int i = 0 ; i < s.size();i++){
             if(i<s.size()-1 && f){
                 if(s[i]=='('&&s[i+1]==')')i++;
-                else if(s[i]=='('&&s[i+1]=='('&&f){
+                else if(s[i]=='('&&s[i+1]=='('){
                     f = 0;
                     count = 1;
                 }
@@ -21,8 +21,8 @@ public:
             else if(!count)count = -1;
             else p+= s[i];
         }
-        if(p==s)return "";
-        else return p;
+        
+        return p;
         
     }
 };
