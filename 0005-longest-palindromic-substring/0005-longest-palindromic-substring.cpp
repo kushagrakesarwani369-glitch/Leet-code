@@ -20,7 +20,6 @@ public:
                     break;
                 }
             }
-            if(count==s.size())break;
         }
         if(index != -1)k = s.substr(index,count);
         return k;
