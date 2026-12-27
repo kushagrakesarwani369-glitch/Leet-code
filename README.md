@@ -50,6 +50,7 @@
 | [0015-3sum](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0031-next-permutation/) | Medium |
+| [0035-search-insert-position](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0035-search-insert-position/) | Easy |
 | [0048-rotate-image](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0054-spiral-matrix/) | Medium |
@@ -144,6 +145,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0268-missing-number/) | Easy |
 | [0704-binary-search](https://github.com/kushagrakesarwani369-glitch/Leet-code/tree/main/0704-binary-search/) | Easy |
